@@ -1,0 +1,482 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+}
+header {
+    background-color: #0b5ed7;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    color: white;
+    justify-content: space-between;
+}
+.logo h2 {
+    font-size: 24px;
+}
+
+
+.shear input {
+    width: 70%;
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+}
+
+nav {
+  
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 900;
+}
+.Logo_tile {
+    display: none;
+}
+.tong {
+    width: 90%;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.tong h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.tong p {
+    color: #555;
+}
+
+.tong input[type="range"] {
+    width: 180px;
+}
+.title {
+    width: 90%;
+    margin: 30px auto 20px;
+    color: #0d6efd;
+}
+.listmenu {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.menu {
+    background-color: white;
+    width: 32%;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.menu h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu {
+    transition: all 0.25s;
+}
+.menu:hover {
+    transform: translateY(-25px);
+}
+.listmenu2 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.menu2 {
+background-color: white;
+width: 50%;
+display: flex;
+flex-direction: column;
+border-radius: 20px;
+ box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+}
+.menu2 img {
+    width: 100%;
+    height: 180px;
+    border-radius: 20px;
+}
+.menu2 h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu2 p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu2 button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu2 button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu2 {
+    transition: all 0.25s;
+}
+.menu2:hover {
+    transform: translateY(-25px);
+}
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+    .Logo_tile {
+        display: inline-block;
+    }
+    .tong {
+    width: 90%;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.tong h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.tong p {
+    color: #555;
+}
+
+.tong input[type="range"] {
+    width: 180px;
+}
+.title {
+    width: 90%;
+    margin: 30px auto 20px;
+    color: #0d6efd;
+}
+.listmenu {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu {
+    background-color: white;
+    width: 45%;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.menu h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu {
+    transition: all 0.25s;
+}
+.menu:hover {
+    transform: translateY(-25px);
+}
+.listmenu2 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+   
+}
+.menu2 {
+background-color: white;
+width: 100%;
+display: flex;
+flex-direction: column;
+border-radius: 20px;
+ box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+
+}
+.menu2 img {
+    width: 100%;
+    height: 180px;
+    border-radius: 20px;
+}
+.menu2 h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu2 p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu2 button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu2 button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu2 {
+    transition: all 0.25s;
+}
+.menu2:hover {
+    transform: translateY(-25px);
+}
+}
+@media (max-width : 750px) {
+      nav {
+        display: none;
+    }
+    .Logo_tile {
+        display: inline-block;
+    }
+    .tong {
+    width: 90%;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.tong h2 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.tong p {
+    color: #555;
+}
+
+.tong input[type="range"] {
+    width: 180px;
+}
+.title {
+    width: 90%;
+    margin: 30px auto 20px;
+    color: #0d6efd;
+}
+.listmenu {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu {
+    background-color: white;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.menu h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu {
+    transition: all 0.25s;
+}
+.menu:hover {
+    transform: translateY(-25px);
+}
+.listmenu2 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+   
+}
+.menu2 {
+background-color: white;
+width: 100%;
+display: flex;
+flex-direction: column;
+border-radius: 20px;
+ box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+
+}
+.menu2 img {
+    width: 100%;
+    height: 180px;
+    border-radius: 20px;
+}
+.menu2 h3 {
+    padding: 15px 20px 5px;
+}
+
+.menu2 p {
+    padding: 0 20px;
+    color: #555;
+    font-size: 14px;
+}
+.menu2 button {
+    margin: 15px 20px 25px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%;
+}
+
+.menu2 button:hover {
+    background-color: #0b5ed7;
+
+}
+.menu2 {
+    transition: all 0.25s;
+}
+.menu2:hover {
+    transform: translateY(-25px);
+}
+}
+}
